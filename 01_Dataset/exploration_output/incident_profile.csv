@@ -1,0 +1,40 @@
+﻿,non_null,null,null_pct,n_unique,sample
+IncidentNumber,398218,0,0.0,398218,000001-01012023
+DateOfCall,398218,0,0.0,1095,2023-01-01 00:00:00
+CalYear,398218,0,0.0,3,2023
+TimeOfCall,398218,0,0.0,83561,00:00:27
+HourOfCall,398218,0,0.0,24,0
+IncidentGroup,398191,27,0.01,3,Fire
+StopCodeDescription,398218,0,0.0,12,Primary Fire
+SpecialServiceType,156861,241357,60.61,20,Lift Release
+PropertyCategory,398211,7,0.0,9,Road Vehicle
+PropertyType,398211,7,0.0,283,Towing caravan (not on tow or on site)
+AddressQualifier,398217,1,0.0,11,On land associated with building
+Postcode_full,156789,241429,60.63,52497,UB2 4NE
+Postcode_district,398218,0,0.0,307,UB2
+UPRN,398218,0,0.0,90515,12142108
+USRN,398218,0,0.0,41317,20601925
+IncGeo_BoroughCode,398218,0,0.0,33,E09000009
+IncGeo_BoroughName,398218,0,0.0,33,EALING
+ProperCase,398218,0,0.0,33,Ealing
+IncGeo_WardCode,397478,740,0.19,704,E05013533
+IncGeo_WardName,397478,740,0.19,693,NORWOOD GREEN
+IncGeo_WardNameNew,397478,740,0.19,693,NORWOOD GREEN
+Easting_m,156789,241429,60.63,41243,514670
+Northing_m,156789,241429,60.63,32396,179437
+Easting_rounded,398218,0,0.0,564,514650
+Northing_rounded,398218,0,0.0,445,179450
+Latitude,156789,241429,60.63,144384,51.5022467376
+Longitude,156789,241429,60.63,144402,-0.3492840383
+FRS,398218,0,0.0,1,London
+IncidentStationGround,398217,1,0.0,102,Southall
+FirstPumpArriving_AttendanceTime,377691,20527,5.15,1196,378
+FirstPumpArriving_DeployedFromStation,377690,20528,5.15,105,Heston
+SecondPumpArriving_AttendanceTime,145553,252665,63.45,1197,509
+SecondPumpArriving_DeployedFromStation,145553,252665,63.45,104,Heston
+NumStationsWithPumpsAttending,394074,4144,1.04,9,3
+NumPumpsAttending,394074,4144,1.04,11,4
+PumpCount,398218,0,0.0,70,4
+PumpMinutesRounded,398218,0,0.0,1551,169
+Notional Cost (£),398218,0,0.0,2818,1025
+NumCalls,398207,11,0.0,74,4

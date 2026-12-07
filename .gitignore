@@ -1,0 +1,12 @@
+# Data nặng: chia sẻ qua Google Drive
+01_Dataset/raw/
+01_Dataset/interim/
+01_Dataset/prepared_for_ssis/
+
+# File tạm
+.ipynb_checkpoints/
+.vs/
+bin/
+obj/
+*.user
+~$*

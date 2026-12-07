@@ -1,0 +1,25 @@
+﻿,non_null,null,null_pct,n_unique,sample
+IncidentNumber,594486,0,0.0,379466,000001-01012023
+CalYear,594486,0,0.0,3,2023
+BoroughName,592393,2093,0.35,36,EALING
+WardName,591364,3122,0.53,693,NORWOOD GREEN
+HourOfCall,594486,0,0.0,24,0
+ResourceMobilisationId,594486,0,0.0,591332,6272343
+Resource_Code,594486,0,0.0,142,G382
+PerformanceReporting,594486,0,0.0,3,2
+DateAndTimeMobilised,594486,0,0.0,373073,01/01/2023 00:00:27
+DateAndTimeMobile,591739,2747,0.46,515478,01/01/2023 00:02:12
+DateAndTimeArrived,594486,0,0.0,534149,01/01/2023 00:08:56
+TurnoutTimeSeconds,591728,2758,0.46,684,105
+TravelTimeSeconds,591718,2768,0.47,1168,404
+AttendanceTimeSeconds,594486,0,0.0,1201,509
+DateAndTimeLeft,594240,246,0.04,539017,01/01/2023 00:54:50
+DateAndTimeReturned,1,594485,100.0,1,30/12/2025 21:15
+DeployedFromStation_Code,594485,1,0.0,113,G38
+DeployedFromStation_Name,594485,1,0.0,113,Heston
+DeployedFromLocation,593839,647,0.11,2,Home Station
+PumpOrder,594486,0,0.0,11,2
+PlusCode_Code,594486,0,0.0,1,Initial
+PlusCode_Description,594486,0,0.0,1,Initial Mobilisation
+DelayCodeId,158277,436209,73.38,10,7
+DelayCode_Description,158277,436209,73.38,10,Arrived but held up - Other reason

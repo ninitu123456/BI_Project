@@ -1,0 +1,254 @@
+Incident: (398218, 39) | Mobilisation: (594486, 24)
+
+===== A. ResourceMobilisationId trùng =====
+Số dòng liên quan: 5362 | Số ID bị trùng: 2208
+Dòng trùng HOÀN TOÀN (mọi cột giống nhau): 3131
+Cột có giá trị KHÁC nhau trong cùng 1 ID (số nhóm):
+BoroughName    14
+WardName       15
+    ResourceMobilisationId   IncidentNumber Resource_Code DateAndTimeMobilised AttendanceTimeSeconds PumpOrder
+589                6273176  000673-02012023          A231  02/01/2023 00:20:27                   279         1
+590                6273176  000673-02012023          A231  02/01/2023 00:20:27                   279         1
+591                6273176  000673-02012023          A231  02/01/2023 00:20:27                   279         1
+800                6273455  000915-02012023          H341  02/01/2023 15:55:12                   280         1
+801                6273455  000915-02012023          H341  02/01/2023 15:55:12                   280         1
+802                6273456  000915-02012023          H401  02/01/2023 15:55:12                   329         2
+
+===== B. DelayCode =====
+DelayCode_Description
+NaN                                   436209
+Not held up                            99965
+Traffic, roadworks, etc                35137
+Traffic calming measures               11627
+Address incomplete/wrong                5497
+Arrived but held up - Other reason      1536
+On outside duty when mobilised          1487
+Mob/Radio problems when mobilised       1167
+Weather conditions                       837
+Appliance/Equipment defect               709
+At drills when mobilised                 315
+Attendance trung vị (giây) theo DelayCode:
+DelayCode_Description
+<NULL>                                300.0
+Weather conditions                    449.0
+At drills when mobilised              456.0
+Traffic calming measures              461.0
+Not held up                           470.0
+On outside duty when mobilised        481.0
+Traffic, roadworks, etc               483.0
+Mob/Radio problems when mobilised     506.0
+Appliance/Equipment defect            507.0
+Arrived but held up - Other reason    518.5
+Address incomplete/wrong              522.0
+
+===== C. DateOfCall =====
+Không parse được: 0
+Ngày bị thiếu: [datetime.date(2023, 12, 31)]
+Số sự cố/ngày: count    1095.0
+mean      363.7
+std        43.2
+min       250.0
+25%       337.0
+50%       361.0
+75%       386.0
+max       694.0
+5 ngày ít sự cố nhất: DateOfCall
+2023-04-10    250
+2023-02-21    254
+2023-03-26    259
+2023-04-06    265
+2023-01-03    267
+
+===== D. Ward =====
+WardName == WardNameNew ở mọi dòng: True
+Mã ward có >1 tên: 0
+Mã ward thuộc >1 borough: 83
+Tên ward dùng cho >1 mã: 11
+      IncGeo_BoroughCode    IncGeo_BoroughName IncGeo_WardCode IncGeo_WardName
+442            E09000024                MERTON       E05013810           ABBEY
+18             E09000002  BARKING AND DAGENHAM       E05014053           ABBEY
+4546           E09000015                HARROW       E05013542         BELMONT
+579            E09000029                SUTTON       E05013755         BELMONT
+7793           E09000001        CITY OF LONDON       E05009294          BRIDGE
+812            E09000026             REDBRIDGE       E05011236          BRIDGE
+507            E09000015                HARROW       E05013545         EDGWARE
+58             E09000003                BARNET       E05013637         EDGWARE
+8954           E09000015                HARROW       E05013637         EDGWARE
+1372           E09000014              HARINGEY       E05013592        HIGHGATE
+175            E09000007                CAMDEN       E05013661        HIGHGATE
+228            E09000005                 BRENT       E05013503         KILBURN
+520            E09000007                CAMDEN       E05013665         KILBURN
+1626           E09000012               HACKNEY       E05009380      LEA BRIDGE
+546            E09000031        WALTHAM FOREST       E05013895      LEA BRIDGE
+51696          E09000012               HACKNEY       E05013895      LEA BRIDGE
+127            E09000007                CAMDEN       E05013668   REGENT'S PARK
+227            E09000033           WESTMINSTER       E05013805   REGENT'S PARK
+49             E09000024                MERTON       E05013825         VILLAGE
+26716          E09000032            WANDSWORTH       E05013825         VILLAGE
+Sự cố thiếu WardCode theo borough:
+IncGeo_BoroughName
+NEWHAM        734
+REDBRIDGE       3
+HILLINGDON      3
+
+===== E. UPRN =====
+Top UPRN toàn bảng: UPRN
+0              241429
+10070703694       200
+10010227695       182
+5124020           181
+10059101565       154
+Top UPRN ở các dòng bị ẩn postcode: UPRN
+0    241429
+PropertyCategory của các dòng bị ẩn: PropertyCategory
+Dwelling           240197
+Non Residential      1232
+
+===== F. Station =====
+Chỉ có ở Mobilisation: ['borehamwood', 'buckinghamshire', 'dartford', 'epsom', 'esher', 'essex', 'fordbridge', 'hertfordshire', 'loughton', 'surrey', 'watford']
+Chỉ có ở Incident: []
+Mã trạm có >1 tên: 0
+Tên trạm có >1 mã: 0
+Số lượt điều xe từ các trạm chỉ có ở Mobilisation:
+DeployedFromStation_Name
+Surrey             8
+Buckinghamshire    4
+Essex              3
+Hertfordshire      2
+Esher              2
+Fordbridge         2
+Dartford           1
+Epsom              1
+Loughton           1
+Watford            1
+Borehamwood        1
+NaN                1
+
+===== G. Orphan records =====
+Sự cố KHÔNG có xe: 20885
+IncidentGroup
+Special Service    18626
+False Alarm         1678
+Fire                 556
+NaN                   25
+StopCodeDescription
+Special Service                          18100
+False alarm - Good intent                  818
+AFA                                        788
+Flood call attended - Batch mobilised      431
+Secondary Fire                             347
+Primary Fire                               203
+Use of Special Operations Room              88
+False alarm - Malicious                     67
+...trong đó vẫn có FirstPump attendance time: 360
+Lượt điều xe KHÔNG có sự cố tương ứng: 2670
+CalYear
+2023    1247
+2025     811
+2024     612
+
+===== H. Định dạng datetime =====
+DateAndTimeMobilised: {'%d/%m/%Y %H:%M:%S': 386504, '%d/%m/%Y %H:%M': 207982, '%Y-%m-%d %H:%M:%S': 0, '%Y-%m-%d %H:%M': 0} | KHÔNG KHỚP: 0 []
+DateAndTimeMobile: {'%d/%m/%Y %H:%M:%S': 384708, '%d/%m/%Y %H:%M': 207031, '%Y-%m-%d %H:%M:%S': 0, '%Y-%m-%d %H:%M': 0} | KHÔNG KHỚP: 0 []
+DateAndTimeArrived: {'%d/%m/%Y %H:%M:%S': 386504, '%d/%m/%Y %H:%M': 207982, '%Y-%m-%d %H:%M:%S': 0, '%Y-%m-%d %H:%M': 0} | KHÔNG KHỚP: 0 []
+DateAndTimeLeft: {'%d/%m/%Y %H:%M:%S': 386362, '%d/%m/%Y %H:%M': 207878, '%Y-%m-%d %H:%M:%S': 0, '%Y-%m-%d %H:%M': 0} | KHÔNG KHỚP: 0 []
+
+===== I. Measures =====
+Attendance = Arrived − Mobilised (±1s): 0.6674
+Attendance = Turnout + Travel (±1s): 1.0
+AttendanceTime (giây): count    594486.0
+mean        365.0
+std         155.0
+min           0.0
+25%         262.0
+50%         342.0
+75%         442.0
+max        1200.0
+Attendance <= 0: 2 | > 1 giờ: 0
+Thời gian ở hiện trường (phút): count    594240.0
+mean         17.6
+std          27.2
+min           0.0
+25%           4.8
+50%           9.2
+75%          18.9
+max         766.0
+On-scene âm: 0 | > 24 giờ: 0
+
+===== J. Múi giờ =====
+Trung vị (xe đầu tiên được điều − giờ gọi), phút, theo tháng:
+1.0      0.0
+2.0      0.0
+3.0      0.0
+4.0    -60.0
+5.0    -60.0
+6.0    -60.0
+7.0    -60.0
+8.0    -60.0
+9.0    -60.0
+10.0   -60.0
+11.0     0.0
+12.0     0.0
+
+===== K. Kiểm tra bổ sung =====
+K1. Orphan theo ngày trong IncidentNumber (top 8):
+IncidentNumber
+31122023    555
+14062025     11
+22072023     10
+03112023     10
+09092025     10
+11042023      9
+17082025      9
+22082024      8
+K2. Attendance khi KHÔNG có delay code: count    436209.0
+mean        314.0
+std         128.0
+min           0.0
+25%         238.0
+50%         300.0
+75%         359.0
+max        1200.0
+K2. Attendance khi CÓ delay code: count    158277.0
+mean        505.0
+std         136.0
+min         360.0
+25%         404.0
+50%         475.0
+75%         560.0
+max        1200.0
+K2. Có delay code theo PumpOrder:
+DelayCode_Description   False    True     All
+PumpOrder                                    
+1                      259352  121922  381274
+10                          2       0       2
+11                          1       0       1
+2                      110456   36120  146576
+3                       31834     232   32066
+4                       19643       3   19646
+5                       13925       0   13925
+6                         872       0     872
+7                          99       0      99
+8                          21       0      21
+9                           4       0       4
+All                    436209  158277  594486
+K3. Sự cố trong các ward thuộc >1 borough: 55564 | thuộc borough THIỂU SỐ: 200
+   IncGeo_WardCode IncGeo_BoroughCode IncGeo_BoroughName     n
+20       E05009308          E09000001     CITY OF LONDON    99
+21       E05009308          E09000030      TOWER HAMLETS     1
+30       E05009320          E09000030      TOWER HAMLETS   507
+29       E05009320          E09000012            HACKNEY     2
+45       E05009333          E09000030      TOWER HAMLETS  1058
+43       E05009333          E09000001     CITY OF LONDON     6
+44       E05009333          E09000012            HACKNEY     1
+48       E05009335          E09000030      TOWER HAMLETS   948
+47       E05009335          E09000012            HACKNEY     8
+58       E05009375          E09000012            HACKNEY   792
+59       E05009375          E09000030      TOWER HAMLETS     1
+61       E05009377          E09000012            HACKNEY  1242
+K4. Cặp (borough, tên ward) có >1 mã: 2
+IncGeo_BoroughName  IncGeo_WardName
+HACKNEY             LEA BRIDGE         2
+HARROW              EDGWARE            2
+K5. Attendance = 1200: 8 | từ 1140 đến 1199: 534
+K5. FirstPump attendance max trong Incident: 1200.0
